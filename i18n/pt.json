@@ -3851,11 +3851,11 @@
       }
     },
     "kkoder-cyclone/oddframe-notes": {
-      "name": "notas oddframe",
-      "description": "Notas com um grafo vivo no estilo ODDFRAME: tags em comum, menções e [[links]] ligam as notas; também abre os arquivos .md de uma pasta que você escolher.",
+      "name": "oddframe-notes",
+      "description": "ODDsidIan — notes as a living knowledge graph: shared tags, mentions and [[wiki links]] pull thoughts together. Onboarding wizard connects your infrastructure in 5 steps. EN / RU / 中文.",
       "source": {
-        "name": "oddframe notes",
-        "description": "Notes with a live graph in the ODDFRAME style: shared tags, mentions and [[links]] pull notes together; also opens the .md files of a folder you pick."
+        "name": "ODDsidIan",
+        "description": "ODDsidIan — notes as a living knowledge graph: shared tags, mentions and [[wiki links]] pull thoughts together. Onboarding wizard connects your infrastructure in 5 steps. EN / RU / 中文."
       }
     },
     "liapunartem/agy-chat": {

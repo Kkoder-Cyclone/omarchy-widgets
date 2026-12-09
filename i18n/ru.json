@@ -3851,11 +3851,11 @@
       }
     },
     "kkoder-cyclone/oddframe-notes": {
-      "name": "заметки oddframe",
-      "description": "Заметки с живым графом в стиле ODDFRAME: общие теги, упоминания и [[ссылки]] связывают заметки; также открывает .md-файлы из выбранной папки.",
+      "name": "ODDsidIan",
+      "description": "ODDsidIan — заметки как живой граф знаний: общие теги, упоминания и [[вики-ссылки]] стягивают мысли; мастер подключения соединяет инфраструктуру за 5 шагов. EN / RU / 中文.",
       "source": {
-        "name": "oddframe notes",
-        "description": "Notes with a live graph in the ODDFRAME style: shared tags, mentions and [[links]] pull notes together; also opens the .md files of a folder you pick."
+        "name": "ODDsidIan",
+        "description": "ODDsidIan — notes as a living knowledge graph: shared tags, mentions and [[wiki links]] pull thoughts together. Onboarding wizard connects your infrastructure in 5 steps. EN / RU / 中文."
       }
     },
     "liapunartem/agy-chat": {
