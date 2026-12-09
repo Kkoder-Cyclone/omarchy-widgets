@@ -856,6 +856,14 @@
         "description": "A folder like home's own: a 2×2 grid of app icons, a tap opens a panel of the apps under the tile; drag icons to reorder, ✕ to remove, hold an empty spot to add"
       }
     },
+    "gamecrysis/net-ifaces": {
+      "name": "interfaces de red",
+      "description": "Muestra las interfaces de red y sus direcciones IPv4, con una prueba rápida de ping o TCP",
+      "source": {
+        "name": "net ifaces",
+        "description": "Shows network interfaces and their IPv4 addresses, with a quick ping/TCP check"
+      }
+    },
     "gbenselum/dns": {
       "name": "dns",
       "description": "Cambia el resolvedor DNS de esta máquina entre Cloudflare, Google, Quad9 y el predeterminado en /etc/resolv.conf, con logotipos, el proveedor activo y su latencia.",
@@ -1872,6 +1880,14 @@
         "description": "Pixel-styled GitHub profile card with live stats, top repositories and username switcher"
       }
     },
+    "mola-maker/orca-hub": {
+      "name": "orca hub",
+      "description": "Centro de mando pixel art para varios agentes de código con Orca × LayerFS-Arrow y mascotas marinas propias",
+      "source": {
+        "name": "orca hub",
+        "description": "Pixel-art Orca × LayerFS-Arrow multi-agent command center with original ocean-squad mascots"
+      }
+    },
     "moustaphawaguihh-hue/lights-out": {
       "name": "apaga las luces",
       "description": "El puzle Lights Out. Toca una luz para cambiarla junto con sus vecinas hasta que todas estén apagadas",
@@ -2112,6 +2128,14 @@
         "description": "A swipe pad: swipe in any of 8 directions to open the app assigned to it."
       }
     },
+    "petrzpav/snow": {
+      "name": "nieve",
+      "description": "Nieve para esquiar: espesor en la cota alta y la baja de una estación, nieve nueva en 24 h, 72 h y la semana, la cota de 0 °C y el mejor día de esquí, para un lugar que buscas o donde estás",
+      "source": {
+        "name": "snow",
+        "description": "Snow for skiing: snow depth at the top and the base of a resort, new snow for 24 h, 72 h and the week, the freezing level and the best ski day, for a place you search or where you are"
+      }
+    },
     "petrzpav/wallswap": {
       "name": "wallswap",
       "description": "Mantiene el fondo fresco: una imagen nueva al día de NASA APOD, Bing, Wikimedia Commons, Wallhaven o tu carpeta en el teléfono o Linux, recortada a la pantalla, con créditos, anterior y conservar",
@@ -2174,6 +2198,14 @@
       "source": {
         "name": "OmaGram Widget",
         "description": "Unofficial Telegram client with your own API keys: folders, chats, channel feed, media, reactions, proxy, QR login"
+      }
+    },
+    "qqq1ew/server-control": {
+      "name": "control de servidor",
+      "description": "Server Control: tu servidor de juegos desde el móvil, con TPS, jugadores, memoria, mundos y consola",
+      "source": {
+        "name": "server-control",
+        "description": "Server Control — game server from your phone: TPS, players, memory, worlds and console"
       }
     },
     "qqq1ew/web-chats": {
@@ -3070,6 +3102,14 @@
       "source": {
         "name": "My Matches – Football",
         "description": "Live football scores, standings and fixtures for your favourite clubs and national teams — matchday browsing, rivals, Europe tabs, Top-5 leagues and match reminders (ESPN)."
+      }
+    },
+    "thaf-cgn/country-radio": {
+      "name": "radio country",
+      "description": "Heartland Public Radio: emisoras de country clásico, Navidad y gospel bluegrass con la canción actual, en segundo plano",
+      "source": {
+        "name": "country radio",
+        "description": "Heartland Public Radio: classic country, Christmas and bluegrass gospel streams with the current song, in the background"
       }
     },
     "thamaago/astroquest": {
@@ -4972,6 +5012,30 @@
       "source": {
         "name": "spectrum",
         "description": "Your apps sorted by the colour of their icons, so the drawer reads as a rainbow: red to violet, then white to black. Run a thumb down the colour strip on the edge to jump to a colour"
+      }
+    },
+    "thefifedawg/reclight-deck": {
+      "name": "reclight deck",
+      "description": "Ventana de un reproductor de casetes: bobina que gira, lo que suena, línea de cinta, teclas, interruptores",
+      "source": {
+        "name": "reclight deck",
+        "description": "Cassette deck window: turning reel, now playing, tape line, keys, switches"
+      }
+    },
+    "thefifedawg/reclight-index": {
+      "name": "reclight index",
+      "description": "Un cajón de apps como la ficha de una casete: pistas numeradas, bloques de letras, un riel de letras, búsqueda",
+      "source": {
+        "name": "reclight index",
+        "description": "An app drawer as a tape index card: numbered tracks, letter blocks, a letter rail, search"
+      }
+    },
+    "thefifedawg/reclight-transport": {
+      "name": "reclight transport",
+      "description": "Frontal de un reproductor de casetes: reloj, vúmetros, fader, teclas",
+      "source": {
+        "name": "reclight transport",
+        "description": "Cassette deck faceplate: clock, VU meters, fader, keys"
       }
     }
   }
