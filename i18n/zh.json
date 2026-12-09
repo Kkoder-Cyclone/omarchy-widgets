@@ -1530,10 +1530,10 @@
     },
     "kkoder-cyclone/oddlist-todo": {
       "name": "oddlist-todo",
-      "description": "ODDFRAME 风格的清单：分区作为筛选标签，点一行即可勾掉，× 删除，新条目从输入框添加。全部保存在小组件里，不用文件。",
+      "description": "ODD-LIST shopping list: how many items remain and the first ones; without our scripts it runs on a built-in demo list (tap a line = done); with them it reads ~/.local/share/oddlist/list.json, and a tap opens the app. CYCLONE ODDFRAME black paper.",
       "source": {
         "name": "oddlist-todo",
-        "description": "A checklist in the ODDFRAME style: sections as filter chips, tap a line to tick it off, × removes it, and new lines come from the input. Kept in the widget, no files."
+        "description": "ODD-LIST shopping list: how many items remain and the first ones; without our scripts it runs on a built-in demo list (tap a line = done); with them it reads ~/.local/share/oddlist/list.json, and a tap opens the app. CYCLONE ODDFRAME black paper."
       }
     },
     "landonthegr8/cymatics": {

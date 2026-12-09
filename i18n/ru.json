@@ -1530,10 +1530,10 @@
     },
     "kkoder-cyclone/oddlist-todo": {
       "name": "oddlist-todo",
-      "description": "Чек-лист в стиле ODDFRAME: разделы как фильтры, тап по строке отмечает её, × удаляет, новые строки — из поля ввода. Всё хранится в виджете, без файлов.",
+      "description": "Список покупок ODD·LIST: сколько осталось купить и первые пункты; без наших скриптов живёт на встроенном демо-списке (тап по пункту — куплено); с ними — читает ~/.local/share/oddlist/list.json, тап открывает приложение. Чёрная бумага CYCLONE ODDFRAME.",
       "source": {
         "name": "oddlist-todo",
-        "description": "A checklist in the ODDFRAME style: sections as filter chips, tap a line to tick it off, × removes it, and new lines come from the input. Kept in the widget, no files."
+        "description": "ODD-LIST shopping list: how many items remain and the first ones; without our scripts it runs on a built-in demo list (tap a line = done); with them it reads ~/.local/share/oddlist/list.json, and a tap opens the app. CYCLONE ODDFRAME black paper."
       }
     },
     "landonthegr8/cymatics": {
